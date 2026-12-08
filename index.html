@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  
+  <!-- WCAG Skip Link for Keyboard & Screen Reader Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Persistent Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Left: Clickable County Seal & County Name Logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle: Centered Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Right: Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+   <!-- Main Content Area -->
+<main id="main-content">
+  <!-- Home Page Only: Full-Width Cropped Banner + Centered White H1 -->
+  <section class="hero-banner" aria-label="Macon County Welcome">
+    <img
+      src="images/pexels-nc-farm-bureau-mark-14144555.png"
+      alt="Scenic mountain view in Macon County, North Carolina"
+      class="hero-bg-img"
+    />
+    <div class="hero-overlay">
+      <h1 class="hero-title">
+        <span class="hero-kicker">Welcome to</span>
+        <span class="hero-main">Macon County</span>
+      </h1>
+    </div>
+  </section>
+
+  <!-- Keep your existing lead paragraph and 6 shortcut buttons right below -->
+<!-- Quick-Launch Civic Bar directly below .hero-banner -->
+<div class="quick-tasks" role="group" aria-label="Popular Services">
+  <a href="Urgent-News.html" class="task-btn task-btn--alert">
+    <span class="task-eyebrow">Alerts</span>
+    <span class="task-label">Urgent News</span>
+  </a>
+
+  <a href="Permits-and-Development.html" class="task-btn">
+    <span class="task-eyebrow">Building</span>
+    <span class="task-label">Apply for Permits</span>
+  </a>
+
+  <a href="Payments.html" class="task-btn">
+    <span class="task-eyebrow">Billing</span>
+    <span class="task-label">Make a Payment</span>
+  </a>
+
+  <a href="parks.html" class="task-btn">
+    <span class="task-eyebrow">Outdoors</span>
+    <span class="task-label">Explore County Parks</span>
+  </a>
+
+  <a href="Jobs.html" class="task-btn">
+    <span class="task-eyebrow">Careers</span>
+    <span class="task-label">County Employment</span>
+  </a>
+
+  <a href="departments.html#directory" class="task-btn">
+    <span class="task-eyebrow">Directory</span>
+    <span class="task-label">Department Directory</span>
+  </a>
+</div>
+
+     <!-- Audience-Segmented Portal Cards -->
+    <section class="self-service-section" aria-labelledby="self-service-heading">
+  <div class="container">
+    
+    <!-- Section Header -->
+    <div class="section-header-bar">
+      <div>
+        <span class="section-eyebrow">Online Civic Hub</span>
+        <h2 id="self-service-heading">Self Service &amp; County Portals</h2>
+      </div>
+      <p class="section-subtitle">Direct access to Macon County online forms, schedules, and department resources.</p>
+    </div>
+
+    <!-- 3-Column Audience Grid -->
+    <div class="audience-grid">
+      
+      <!-- Card 1: Residents & Homeowners -->
+      <article class="audience-card">
+        <div class="audience-card-header">
+          <span class="audience-tag">For Locals</span>
+          <h3>Residents &amp; Homeowners</h3>
+        </div>
+        <p class="audience-desc">
+          Access property tax portals, utility schedules, waste management hours, and community announcements.
+        </p>
+        <ul class="audience-quick-links">
+          <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+          <li><a href="Solid-Waste.html">Transfer Station &amp; Recycling Hours</a></li>
+          <li><a href="GIS-Mapping.html">Property Records &amp; GIS Maps</a></li>
+        </ul>
+        <a href="Residents.html" class="audience-cta">
+          Explore Resident Services <span class="sr-only">for Residents &amp; Homeowners</span> &rarr;
+        </a>
+      </article>
+
+      <!-- Card 2: Businesses & Contractors -->
+      <article class="audience-card">
+        <div class="audience-card-header">
+          <span class="audience-tag">Commerce &amp; Development</span>
+          <h3>Businesses &amp; Contractors</h3>
+        </div>
+        <p class="audience-desc">
+          Find zoning maps, building permit applications, licensing guidelines, and open county RFPs.
+        </p>
+        <ul class="audience-quick-links">
+          <li><a href="Permits-and-Development.html">Apply for Building Permits</a></li>
+          <li><a href="Zoning.html">Zoning &amp; Land Use Ordinances</a></li>
+          <li><a href="Bids-RFPs.html">Open County Bids &amp; RFPs</a></li>
+        </ul>
+        <a href="Business.html" class="audience-cta">
+          Open Business Portal <span class="sr-only">for Businesses &amp; Contractors</span> &rarr;
+        </a>
+      </article>
+
+      <!-- Card 3: Visitors & Recreation -->
+      <article class="audience-card">
+        <div class="audience-card-header">
+          <span class="audience-tag">Explore the Mountains</span>
+          <h3>Visitors &amp; Recreation</h3>
+        </div>
+        <p class="audience-desc">
+          Discover Macon County parks, recreation schedules, greenways, and our mountain heritage since 1828.
+        </p>
+        <ul class="audience-quick-links">
+          <li><a href="Parks-Recreation.html">County Parks &amp; Trails</a></li>
+          <li><a href="Events.html">Community Calendar &amp; Festivals</a></li>
+          <li><a href="Heritage.html">Macon County History (Est. 1828)</a></li>
+        </ul>
+        <a href="Visitors.html" class="audience-cta">
+          Plan Your Visit <span class="sr-only">for Visitors &amp; Recreation</span> &rarr;
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Current News -->
+ <section class="news-section" aria-labelledby="news-heading">
+  <div class="container">
+    
+    <!-- Section Header -->
+    <div class="news-header">
+      <div class="news-title-group">
+        <span class="news-eyebrow">Updates &amp; Announcements</span>
+        <h2 id="news-heading">Recent County News</h2>
+      </div>
+      <a href="Urgent-News.html" class="news-all-link">View All News &rarr;</a>
+    </div>
+
+    <!-- 3-Column Card Grid (No Side-Scrolling) -->
+    <div class="news-grid">
+      
+      <!-- News Card 1 -->
+      <article class="news-card">
+        <div class="news-card-media">
+          <img src="images/pexels-taryn-elliott-4231477.jpg" alt="two pairs of feet with holiday socks sitting in front of a fireplace" loading="lazy">
+          <span class="news-badge">Community</span>
+        </div>
+        <div class="news-card-body">
+          <time datetime="2026-11-08" class="news-date">Nov 8, 2026</time>
+          <h3 class="news-card-title">
+            <a href="news-winter-warmth.html">Stay Warm During This Winter</a>
+          </h3>
+          <p class="news-excerpt">
+            Find local heating assistance programs, cold-weather shelter hours, and winter home weatherization tips for Macon County residents.
+          </p>
+          <a href="news-winter-warmth.html" class="news-read-more">
+            Read Article <span class="sr-only">about Stay Warm During This Winter</span> &rarr;
+          </a>
+        </div>
+      </article>
+
+      <!-- News Card 2 -->
+      <article class="news-card">
+        <div class="news-card-media">
+          <img src="images/pexels-karola-g-5718059.jpg" alt="Fresh seasonal meal with multiple plates of meat, vegetables, and desserts" loading="lazy">
+          <span class="news-badge">Resources</span>
+        </div>
+        <div class="news-card-body">
+          <time datetime="2026-11-17" class="news-date">Nov 17, 2026</time>
+          <h3 class="news-card-title">
+            <a href="news-holiday-dinners.html">Ways to Afford Holiday Dinners</a>
+          </h3>
+          <p class="news-excerpt">
+            Explore Franklin and Highlands food pantry distribution schedules, community meal drives, and seasonal nutrition support.
+          </p>
+          <a href="news-holiday-dinners.html" class="news-read-more">
+            Read Article <span class="sr-only">about Ways to Afford Holiday Dinners</span> &rarr;
+          </a>
+        </div>
+      </article>
+
+      <!-- News Card 3 -->
+      <article class="news-card">
+        <div class="news-card-media">
+          <img src="images/pexels-aperture-36129841.jpg" alt="Deep sidewalk view of a yellow school bus in a snowy neighborhood" loading="lazy">
+          <span class="news-badge">Schools &amp; Safety</span>
+        </div>
+        <div class="news-card-body">
+          <time datetime="2026-12-01" class="news-date">Dec 1, 2026</time>
+          <h3 class="news-card-title">
+            <a href="news-school-weather.html">Weather Concerns for Schools Answered</a>
+          </h3>
+          <p class="news-excerpt">
+            Learn how Macon County Schools evaluate mountain road conditions, announce delays, and notify families during winter weather.
+          </p>
+          <a href="news-school-weather.html" class="news-read-more">
+            Read Article <span class="sr-only">about Weather Concerns for Schools Answered</span> &rarr;
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+  </main>
+
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Zero-JS Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

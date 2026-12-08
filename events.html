@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="events-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+<main id="main-content">
+  <!-- 1. Large Top Hero Image Space -->
+  <section class="events-hero" aria-label="Macon County Community Events">
+    <img src="images/pexels-ezgibircan-28235603.jpg" alt="Scenic view of community smiling with bubbles in the air" class="events-hero-img" />
+    <div class="events-hero-overlay">
+      <div class="container">
+        <span class="hero-kicker">Community &amp; Civic Life</span>
+        <p class="hero-caption">Discover public meetings, seasonal festivals, and park programs across Franklin and Highlands.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Events Heading & Category Filters -->
+  <section class="events-controls-section" aria-labelledby="events-page-title">
+    <div class="container">
+      <div class="events-header-row">
+        <div class="events-title-block">
+          <h1 id="events-page-title">County Events &amp; Meetings</h1>
+          <p class="events-subtitle">Browse upcoming municipal meetings, library workshops, and community gatherings.</p>
+        </div>
+      </div>
+
+      <!-- Pure CSS Category Filter Tabs -->
+      <div class="events-filter-wrapper">
+        <input type="radio" name="event-cat" id="cat-all" class="cat-radio" checked />
+        <input type="radio" name="event-cat" id="cat-gov" class="cat-radio" />
+        <input type="radio" name="event-cat" id="cat-community" class="cat-radio" />
+        <input type="radio" name="event-cat" id="cat-parks" class="cat-radio" />
+
+        <div class="cat-tab-bar" role="tablist" aria-label="Filter events by category">
+          <label for="cat-all" class="cat-tab">All Events</label>
+          <label for="cat-gov" class="cat-tab">Government &amp; Board</label>
+          <label for="cat-community" class="cat-tab">Community &amp; Arts</label>
+          <label for="cat-parks" class="cat-tab">Parks &amp; Recreation</label>
+        </div>
+
+        <!-- 3. Event Listings Feed -->
+        <div class="events-feed">
+          <!-- Event 1 -->
+          <article id="event-dec-08" class="event-card" data-category="gov">
+            <div class="event-date-badge" aria-label="December 8">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">08</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-gov">Government &amp; Board</span>
+                <span class="event-time">6:00 PM &ndash; 8:30 PM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-08">Board of Commissioners Regular Monthly Meeting</a></h2>
+              <p class="event-location"><strong>Location:</strong> County Courthouse &bull; 5 West Main Street, Franklin, NC (3rd Floor Boardroom)</p>
+              <p class="event-desc">Public session covering winter road maintenance updates, Parks &amp; Recreation capital projects, and open public comment.</p>
+            </div>
+          </article>
+
+          <!-- Event 2 -->
+          <article id="event-dec-10" class="event-card" data-category="community">
+            <div class="event-date-badge" aria-label="December 10">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">10</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-community">Community &amp; Arts</span>
+                <span class="event-time">4:30 PM &ndash; 6:00 PM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-10">Appalachian Heritage Craft &amp; Storytelling Evening</a></h2>
+              <p class="event-location"><strong>Location:</strong> Macon County Public Library &bull; 149 Siler Farm Rd, Franklin, NC</p>
+              <p class="event-desc">An all-ages evening featuring local basket weavers, traditional mountain folk stories, and warm apple cider.</p>
+            </div>
+          </article>
+
+          <!-- Event 3 -->
+          <article id="event-dec-12" class="event-card" data-category="community">
+            <div class="event-date-badge" aria-label="December 12">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">12</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-community">Community &amp; Arts</span>
+                <span class="event-time">5:00 PM &ndash; 8:30 PM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-12">Winter Candlelight Stroll &amp; Holiday Market</a></h2>
+              <p class="event-location"><strong>Location:</strong> Downtown Franklin Town Square &bull; Main Street, Franklin, NC</p>
+              <p class="event-desc">Local artisan booths, live acoustic carolers, carriage rides, and extended evening hours for downtown shops.</p>
+            </div>
+          </article>
+
+          <!-- Event 4 -->
+          <article id="event-dec-15" class="event-card" data-category="gov">
+            <div class="event-date-badge" aria-label="December 15">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">15</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-gov">Government &amp; Board</span>
+                <span class="event-time">5:30 PM &ndash; 7:00 PM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-15">Planning Board &amp; Zoning Public Hearing</a></h2>
+              <p class="event-location"><strong>Location:</strong> Macon County Annex &bull; 1834 Lakeside Drive, Franklin, NC</p>
+              <p class="event-desc">Review of residential subdivision proposals, watershed protection ordinances, and upcoming 2027 land-use updates.</p>
+            </div>
+          </article>
+
+          <!-- Event 5 -->
+          <article id="event-dec-18" class="event-card" data-category="parks">
+            <div class="event-date-badge" aria-label="December 18">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">18</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-parks">Parks &amp; Recreation</span>
+                <span class="event-time">9:00 AM &ndash; 11:30 AM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-18">Guided Winter Birding &amp; Greenway Walk</a></h2>
+              <p class="event-location"><strong>Location:</strong> Little Tennessee River Greenway &bull; Big Bear Park Trailhead</p>
+              <p class="event-desc">Join county naturalists for a flat, accessible 2-mile walk spotting wintering waterfowl and songbirds along the river.</p>
+            </div>
+          </article>
+
+          <!-- Event 6 -->
+          <article id="event-dec-19" class="event-card" data-category="parks">
+            <div class="event-date-badge" aria-label="December 19">
+              <span class="badge-month">DEC</span>
+              <span class="badge-day">19</span>
+            </div>
+            <div class="event-details">
+              <div class="event-meta">
+                <span class="event-tag tag-parks">Parks &amp; Recreation</span>
+                <span class="event-time">1:00 PM &ndash; 4:00 PM</span>
+              </div>
+              <h2 class="event-title"><a href="#event-dec-19">Youth Indoor Pickleball &amp; Family Open Gym</a></h2>
+              <p class="event-location"><strong>Location:</strong> Macon County Community Facilities Building &bull; 1288 Georgia Rd</p>
+              <p class="event-desc">Free equipment loaners and beginner clinics for youth ages 8&ndash;16, followed by open family court play.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="contact-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+<main id="main-content" class="contact-page-wrapper">
+  <!-- Page Title Banner -->
+  <section class="page-banner" aria-labelledby="page-title">
+    <div class="container">
+      <h1 id="page-title">Contact Macon County Officials</h1>
+      <p>Submit an inquiry, request assistance, or reach our county offices directly.</p>
+    </div>
+  </section>
+
+  <!-- Main Two-Column Contact Grid -->
+  <div class="container contact-layout">
+    
+    <!-- Left Column: Citizen Contact Form -->
+    <section class="contact-form-card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Send a Message to County Officials</h2>
+      <p class="form-intro">Fields marked with <span class="required-star" aria-hidden="true">*</span> are required. Please do not submit sensitive personal data such as Social Security numbers.</p>
+
+      <form action="#submitted" method="get" class="citizen-form">
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="citizen-name">Full Name <span class="required-star" aria-hidden="true">*</span></label>
+          <input type="text" id="citizen-name" name="citizen-name" placeholder="Jane Doe" autocomplete="name" required />
+        </div>
+
+        <!-- Street Address -->
+        <div class="form-group">
+          <label for="citizen-address">Street Address <span class="required-star" aria-hidden="true">*</span></label>
+          <input type="text" id="citizen-address" name="citizen-address" placeholder="123 Main St, Franklin, NC 28734" autocomplete="street-address" required />
+        </div>
+
+        <!-- Phone & Email Row -->
+        <div class="form-row-two">
+          <div class="form-group">
+            <label for="citizen-phone">Phone Number <span class="required-star" aria-hidden="true">*</span></label>
+            <input type="tel" id="citizen-phone" name="citizen-phone" placeholder="(828) 555-0199" autocomplete="tel" required />
+          </div>
+
+          <div class="form-group">
+            <label for="citizen-email">Email Address <span class="required-star" aria-hidden="true">*</span></label>
+            <input type="email" id="citizen-email" name="citizen-email" placeholder="jane.doe@example.com" autocomplete="email" required />
+          </div>
+        </div>
+
+        <!-- Subject -->
+        <div class="form-group">
+          <label for="inquiry-subject">Subject <span class="required-star" aria-hidden="true">*</span></label>
+          <input type="text" id="inquiry-subject" name="inquiry-subject" placeholder="e.g., Zoning Question, Commissioner Inquiry, Road Maintenance" required />
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+          <label for="inquiry-message">Message <span class="required-star" aria-hidden="true">*</span></label>
+          <textarea id="inquiry-message" name="inquiry-message" rows="6" placeholder="Provide details regarding your question, request, or feedback..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Message</button>
+      </form>
+    </section>
+
+    <!-- Right Column: Static Info Side Panel -->
+    <aside class="contact-sidebar" aria-label="County Contact Directory and Emergency Information">
+      
+      <!-- Emergency Services Box -->
+      <div class="info-card emergency-card">
+        <h2>Emergency Services</h2>
+        <p class="emergency-highlight"><strong>Life-Threatening Emergencies:</strong> Dial <a href="tel:911">911</a></p>
+        <ul class="info-list">
+          <li><strong>Non-Emergency Dispatch:</strong> <a href="tel:8283492104">(828) 349-2104</a></li>
+          <li><strong>Macon County Sheriff's Office:</strong> <a href="tel:8283492104">(828) 349-2104</a></li>
+          <li><strong>Emergency Management:</strong> <a href="tel:8283492067">(828) 349-2067</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Service & General Info -->
+      <div class="info-card">
+        <h2>Customer Service &amp; Administration</h2>
+        <ul class="info-list">
+          <li><strong>Main Switchboard:</strong> <a href="tel:8283492000">(828) 349-2000</a></li>
+          <li><strong>County Manager's Office:</strong> <a href="tel:8283492025">(828) 349-2025</a></li>
+          <li><strong>Tax &amp; Billing Support:</strong> <a href="tel:8283492144">(828) 349-2144</a></li>
+          <li><strong>Office Hours:</strong> Mon–Fri, 8:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- Key County Locations -->
+      <div class="info-card">
+        <h2>Key County Locations</h2>
+
+        <div class="location-item">
+          <div class="location-thumb">
+            <img src="images/pexels-philevenphotos-35674153.jpg" alt="Macon County Courthouse in Franklin, NC" />
+          </div>
+          <div class="location-details">
+            <h3>County Courthouse &amp; Admin</h3>
+            <p>5 West Main Street<br />Franklin, NC 28734</p>
+          </div>
+        </div>
+
+        <div class="location-item">
+          <div class="location-thumb">
+            <img src="images/pexels-gojuanca-36938793.jpg" alt="Macon County Health and Human Services building" />
+          </div>
+          <div class="location-details">
+            <h3>Health &amp; Human Services</h3>
+            <p>1830 Lakeside Drive<br />Franklin, NC 28734</p>
+          </div>
+        </div>
+
+        <div class="location-item">
+          <div class="location-thumb">
+            <img src="images/pexels-binyaminmellish-1500459.jpg" alt="Highlands Satellite Office exterior" />
+          </div>
+          <div class="location-details">
+            <h3>Highlands Satellite Office</h3>
+            <p>465 Carolina Way<br />Highlands, NC 28741</p>
+          </div>
+        </div>
+      </div>
+
+    </aside> <!-- 1. Closes .contact-sidebar -->
+  </div>     <!-- 2. Closes .contact-layout -->
+</main>      <!-- 3. Closes #main-content -->
+
+<footer class="site-footer">
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="government-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+<ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="site-main">
+    <!-- Sub-Page Hero & Breadcrumb -->
+    <section class="page-hero" aria-labelledby="gov-page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb-list">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Government</li>
+          </ol>
+        </nav>
+        <h1 id="gov-page-heading">Macon County Government</h1>
+        <p class="page-subtitle">
+          Serving Macon County residents since 1828 through transparent leadership, fiscal stewardship, and public engagement.
+        </p>
+      </div>
+    </section>
+
+    <!-- Leadership & Governing Body -->
+    <section class="gov-section" aria-labelledby="leadership-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="leadership-heading">Leadership &amp; Governing Body</h2>
+          <p>How county policy, daily operations, and constitutional offices serve Macon County.</p>
+        </header>
+
+        <div class="gov-grid">
+          <article class="gov-card audience-card">
+            <h3>Board of Commissioners</h3>
+            <p>
+              The five-member elected governing body sets county policy, adopts the annual budget, and enacts local ordinances.
+            </p>
+            <ul class="card-links">
+              <li><a href="#commissioners">Meet the Commissioners</a></li>
+              <li><a href="#districts">Commissioner Districts</a></li>
+              <li><a href="contact.html">Contact the Board</a></li>
+            </ul>
+          </article>
+
+          <article class="gov-card audience-card">
+            <h3>County Manager &amp; Administration</h3>
+            <p>
+              Appointed by the Board of Commissioners to oversee daily county operations, coordinate departments, and implement policy.
+            </p>
+            <ul class="card-links">
+              <li><a href="#county-manager">Office of the County Manager</a></li>
+              <li><a href="#org-structure">Organizational Structure</a></li>
+              <li><a href="#budget-finance">Annual Budget &amp; Audits</a></li>
+            </ul>
+          </article>
+
+          <article class="gov-card audience-card">
+            <h3>Elected Constitutional Officers</h3>
+            <p>
+              Countywide officials elected directly by Macon County voters to carry out statutory public duties.
+            </p>
+            <ul class="card-links">
+              <li><a href="departments.html#sheriff">Sheriff&apos;s Office</a></li>
+              <li><a href="departments.html#register-of-deeds">Register of Deeds</a></li>
+              <li><a href="departments.html#clerk-of-court">Clerk of Superior Court</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Meetings, Agendas & Records -->
+    <section class="gov-section meetings-band" aria-labelledby="meetings-heading">
+      <div class="container meetings-layout">
+        <div class="meetings-primary">
+          <h2 id="meetings-heading">Public Meetings, Agendas &amp; Records</h2>
+          <p>
+            In accordance with North Carolina open meetings and public records laws, meeting schedules, packets, and official records are posted for public review.
+          </p>
+
+          <div class="meeting-notice" role="region" aria-label="Regular Meeting Location">
+            <h3>Regular Meeting Location</h3>
+            <p>
+              <strong>Macon County Courthouse &amp; Administration</strong><br>
+              5 West Main Street, Franklin, NC 28734
+            </p>
+          </div>
+        </div>
+
+        <aside class="meetings-actions" aria-label="Meeting and Records Links">
+          <h3>Quick Civic Actions</h3>
+          <ul class="action-link-list">
+            <li><a href="#agendas-minutes">View Agendas &amp; Minutes</a></li>
+            <li><a href="#meeting-calendar">Meeting Schedule &amp; Calendar</a></li>
+            <li><a href="#public-comment">Public Comment Guidelines</a></li>
+            <li><a href="#public-records">Submit a Public Records Request</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Boards & Commissions -->
+    <section class="gov-section" aria-labelledby="boards-heading">
+      <div class="container boards-layout">
+        <div class="boards-intro">
+          <h2 id="boards-heading">Boards &amp; Commissions</h2>
+          <p>
+            Citizen advisory boards and commissions review land use, public health, libraries, recreation, and community initiatives to advise the Board of Commissioners.
+          </p>
+          <p>
+            Residents interested in civic service can review open appointments and submit an application for consideration.
+          </p>
+        </div>
+
+        <div class="boards-directory">
+          <h3>Advisory Opportunities &amp; Resources</h3>
+          <ul class="link-list">
+            <li><a href="#active-boards">Active Boards &amp; Commissions</a></li>
+            <li><a href="#board-vacancies">Current Vacancies &amp; Appointments</a></li>
+            <li><a href="#board-application">Advisory Board Application</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordinances, Finance & Public Transparency -->
+    <section class="gov-section transparency-band" aria-labelledby="transparency-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="transparency-heading">Ordinances, Finance &amp; Transparency</h2>
+          <p>Official county codes, financial reports, procurement opportunities, and election resources.</p>
+        </header>
+
+        <div class="gov-directory-grid">
+          <section aria-labelledby="laws-policies-heading">
+            <h3 id="laws-policies-heading">Laws &amp; Policies</h3>
+            <ul class="link-list">
+              <li><a href="#code-of-ordinances">Code of Ordinances</a></li>
+              <li><a href="#development-ordinances">Land Use &amp; Development Rules</a></li>
+              <li><a href="#accessibility-policy">Accessibility &amp; Non-Discrimination</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="finance-bids-heading">
+            <h3 id="finance-bids-heading">Finance &amp; Bids</h3>
+            <ul class="link-list">
+              <li><a href="#adopted-budget">Adopted Annual Budget</a></li>
+              <li><a href="#financial-reports">Audits &amp; Financial Reports</a></li>
+              <li><a href="#bids-rfps">Bids, RFPs &amp; Procurement</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="elections-civic-heading">
+            <h3 id="elections-civic-heading">Elections &amp; Civic Info</h3>
+            <ul class="link-list">
+              <li><a href="#board-of-elections">Macon County Board of Elections</a></li>
+              <li><a href="#voter-info">Voter Registration &amp; Polling Info</a></li>
+              <li><a href="#state-federal-reps">State &amp; Federal Representatives</a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+    <!-- Government Buildings: 2 Side-by-Side Spots with Photos -->
+    <section class="gov-section locations-band" aria-labelledby="locations-heading">
+      <div class="container">
+        <header class="section-header ruled-header">
+          <h2 id="locations-heading">Government Buildings</h2>
+          <p>Key county facilities in Franklin, NC.</p>
+        </header>
+
+        <div class="locations-two-col">
+          <article class="location-spot">
+            <img class="location-photo" src="images/pexels-philevenphotos-35674153.jpg" alt="Courthouse">
+            <div class="location-body">
+              <h3>Macon County Courthouse</h3>
+              <p class="location-address">5 W Main St, Franklin, NC 28734</p>
+              <a class="location-link" href="#courthouse-info">Court &amp; County Info</a>
+            </div>
+          </article>
+
+          <article class="location-spot">
+            <img class="location-photo" src="images/pexels-gojuanca-36938793.jpg" alt="Public Health Center">
+            <div class="location-body">
+              <h3>Macon County Public Health Center</h3>
+              <p class="location-address">1830 Lakeside Dr, Franklin, NC 28734</p>
+              <a class="location-link" href="#health-info">Public Health Info</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

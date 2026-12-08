@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="departments-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+<main id="main-content" class="departments-section">
+  <div class="dept-container">
+    <header class="dept-page-header">
+      <h1>County Departments</h1>
+      <p>Connect directly with Macon County offices, public services, and administrative teams.</p>
+      
+      <!-- Centralised Search Bar -->
+      <div class="dept-search-wrap">
+        <label for="dept-search" class="sr-only">Search departments</label>
+        <input 
+          type="search" 
+          id="dept-search" 
+          class="dept-search-input" 
+          placeholder="Search departments, phone numbers, or services..." 
+          autocomplete="off"
+        >
+      </div>
+    </header>
+
+    <!-- Uniform Vertical Stack -->
+    <ul class="dept-list" id="dept-list" role="list">
+      
+      <!-- Department 1 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" alt="Financial ledger and calculator on an office desk">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#finance">Finance &amp; Tax Administration</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492020">(828) 349-2020</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:finance@maconnc.org">finance@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>5 West Main Street, 2nd Floor</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <!-- Department 2 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Architectural blueprints and construction site">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#planning">Planning, Permitting &amp; Development</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492070">(828) 349-2070</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:permits@maconnc.org">permits@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>1834 Lakeside Drive, Suite 100</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <!-- Department 3 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=600&q=80" alt="Sunlit walking trail surrounded by green trees in a county park">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#parks">Parks &amp; Recreation</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492090">(828) 349-2090</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:recreation@maconnc.org">recreation@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>1288 Georgia Road</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <!-- Department 4 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80" alt="Official municipal records and legal volumes on a shelf">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#clerk">County Manager &amp; Clerk</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492025">(828) 349-2025</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:clerk@maconnc.org">clerk@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>5 West Main Street, Suite 301</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <!-- Department 5 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80" alt="Public health specialist reviewing community wellness data">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#health">Public Health &amp; Human Services</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492081">(828) 349-2081</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:health@maconnc.org">health@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>1830 Lakeside Drive</dd></div>
+          </dl>
+        </div>
+      </li>
+
+      <!-- Department 6 -->
+      <li class="dept-row">
+        <div class="dept-thumb">
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=600&q=80" alt="Municipal recycling and solid waste management facility">
+        </div>
+        <div class="dept-body">
+          <h2 class="dept-title"><a href="#solid-waste">Solid Waste &amp; Environmental Services</a></h2>
+          <dl class="dept-meta">
+            <div><dt>Phone</dt><dd><a href="tel:8283492220">(828) 349-2220</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:solidwaste@maconnc.org">solidwaste@maconnc.org</a></dd></div>
+            <div><dt>Address</dt><dd>1468 Lakeside Drive</dd></div>
+          </dl>
+        </div>
+      </li>
+
+    </ul>
+
+    <p id="dept-no-results" class="dept-empty" hidden>No departments match your search.</p>
+  </div>
+</main>
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="services-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+<main id="main-content" class="services-page">
+  <!-- Page Intro & Breadcrumb -->
+  <section class="page-banner">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Services</li>
+        </ol>
+      </nav>
+      <h1>County Services</h1>
+      <p class="page-lead">Access online payments, permits, public records, and local programs across Macon County.</p>
+    </div>
+  </section>
+
+  <!-- Section 1: Pure CSS Interactive Service Categories (No JS) -->
+  <section class="service-categories-section" aria-labelledby="categories-heading">
+    <div class="container">
+      <div class="section-header-inline">
+        <h2 id="categories-heading">Browse by Category</h2>
+        <span class="section-hint">Select a category below to view featured tasks</span>
+      </div>
+
+      <!-- Radio controls for zero-JS category switching -->
+      <div class="category-tabs">
+        <input type="radio" name="service-cat" id="cat-1" class="cat-radio" checked>
+        <input type="radio" name="service-cat" id="cat-2" class="cat-radio">
+        <input type="radio" name="service-cat" id="cat-3" class="cat-radio">
+        <input type="radio" name="service-cat" id="cat-4" class="cat-radio">
+        <input type="radio" name="service-cat" id="cat-5" class="cat-radio">
+        <input type="radio" name="service-cat" id="cat-6" class="cat-radio">
+
+        <!-- Category Index Grid (Numbered editorial list, no heavy boxes) -->
+        <div class="category-grid" role="tablist" aria-label="Service Categories">
+          <label for="cat-1" class="cat-item">
+            <span class="cat-num">01</span>
+            <span class="cat-info">
+              <strong>Taxes &amp; Payments</strong>
+              <span>Property bills, utility payments, and fee schedules</span>
+            </span>
+          </label>
+
+          <label for="cat-2" class="cat-item">
+            <span class="cat-num">02</span>
+            <span class="cat-info">
+              <strong>Permits &amp; Property</strong>
+              <span>Building inspections, zoning maps, and GIS land records</span>
+            </span>
+          </label>
+
+          <label for="cat-3" class="cat-item">
+            <span class="cat-num">03</span>
+            <span class="cat-info">
+              <strong>Public Health &amp; Family</strong>
+              <span>Clinic appointments, social services, and wellness</span>
+            </span>
+          </label>
+
+          <label for="cat-4" class="cat-item">
+            <span class="cat-num">04</span>
+            <span class="cat-info">
+              <strong>Trash, Recycling &amp; Water</strong>
+              <span>Convenience centers, landfill hours, and watershed info</span>
+            </span>
+          </label>
+
+          <label for="cat-5" class="cat-item">
+            <span class="cat-num">05</span>
+            <span class="cat-info">
+              <strong>Parks, Trails &amp; Community</strong>
+              <span>Facility rentals, youth sports, and library events</span>
+            </span>
+          </label>
+
+          <label for="cat-6" class="cat-item">
+            <span class="cat-num">06</span>
+            <span class="cat-info">
+              <strong>Records &amp; Civic Engagement</strong>
+              <span>Deeds, marriage licenses, voting, and board meetings</span>
+            </span>
+          </label>
+        </div>
+
+        <!-- Dynamic Preview Strip for Selected Category -->
+        <div class="category-panels">
+          <div class="cat-panel panel-1">
+            <h3>Popular in Taxes &amp; Payments</h3>
+            <ul class="quick-task-links">
+              <li><a href="#pay-tax">Pay Real Estate &amp; Personal Property Tax →</a></li>
+              <li><a href="#tax-relief">Apply for Elderly or Disabled Tax Exclusion →</a></li>
+              <li><a href="#business-listing">File Annual Business Personal Property Listing →</a></li>
+            </ul>
+          </div>
+
+          <div class="cat-panel panel-2">
+            <h3>Popular in Permits &amp; Property</h3>
+            <ul class="quick-task-links">
+              <li><a href="#building-permit">Submit a Residential Building Permit →</a></li>
+              <li><a href="#gis-map">Launch Macon County Interactive GIS Parcel Map →</a></li>
+              <li><a href="#septic-permit">Request Septic &amp; Well Environmental Evaluation →</a></li>
+            </ul>
+          </div>
+
+          <div class="cat-panel panel-3">
+            <h3>Popular in Public Health &amp; Family</h3>
+            <ul class="quick-task-links">
+              <li><a href="#immunizations">Schedule Immunizations &amp; Health Screenings →</a></li>
+              <li><a href="#wic-food">Apply for Food, Nutrition &amp; WIC Assistance →</a></li>
+              <li><a href="#veterans">Connect with Macon County Veterans Services →</a></li>
+            </ul>
+          </div>
+
+          <div class="cat-panel panel-4">
+            <h3>Popular in Trash, Recycling &amp; Water</h3>
+            <ul class="quick-task-links">
+              <li><a href="#convenience-sites">View Convenience Center Locations &amp; Hours →</a></li>
+              <li><a href="#hazardous-waste">Household Hazardous Waste &amp; Electronics Drop-off →</a></li>
+              <li><a href="#erosion-control">Watershed &amp; Soil Erosion Compliance Guidelines →</a></li>
+            </ul>
+          </div>
+
+          <div class="cat-panel panel-5">
+            <h3>Popular in Parks, Trails &amp; Community</h3>
+            <ul class="quick-task-links">
+              <li><a href="#shelter-rental">Reserve a Park Pavilion or Community Room →</a></li>
+              <li><a href="#youth-leagues">Register for Seasonal Youth Athletics →</a></li>
+              <li><a href="#greenway">Explore Little Tennessee Greenway Trail Maps →</a></li>
+            </ul>
+          </div>
+
+          <div class="cat-panel panel-6">
+            <h3>Popular in Records &amp; Civic Engagement</h3>
+            <ul class="quick-task-links">
+              <li><a href="#register-deeds">Search Official Land Records &amp; Plats →</a></li>
+              <li><a href="#vital-records">Request Certified Birth, Death, or Marriage Records →</a></li>
+              <li><a href="#board-agendas">View Board of Commissioners Agendas &amp; Minutes →</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Address-Based Service Lookup Band (Inspired by Raleigh's "Find Your Services") -->
+  <section class="address-finder-band" aria-labelledby="finder-heading">
+    <div class="container finder-inner">
+      <div class="finder-copy">
+        <h2 id="finder-heading">Find Services for Your Address</h2>
+        <p>Enter a street address in Franklin, Highlands, or unincorporated Macon County to check trash districts, voting precincts, and zoning.</p>
+      </div>
+      <form class="finder-form" action="#directory-results" method="get">
+        <label for="street-address" class="visually-hidden">Enter your street address</label>
+        <input type="text" id="street-address" name="address" placeholder="e.g., 5 West Main Street, Franklin, NC">
+        <button type="submit" class="btn-primary">Check Address</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Section 3: Filterable All-Services Directory (Cardless horizontal rows matching Departments) -->
+  <section class="all-services-section" id="directory-results" aria-labelledby="all-services-heading">
+    <div class="container">
+      <div class="directory-header">
+        <div>
+          <h2 id="all-services-heading">All County Services</h2>
+          <p class="directory-count">Showing 12 featured services across 6 departments</p>
+        </div>
+
+        <!-- Clean inline filter bar -->
+        <form class="directory-filters" action="#directory-results" method="get">
+          <div class="filter-group">
+            <label for="filter-dept">Department</label>
+            <select id="filter-dept" name="department">
+              <option value="all">All Departments</option>
+              <option value="finance">Finance &amp; Tax</option>
+              <option value="planning">Planning &amp; Permitting</option>
+              <option value="health">Public Health</option>
+              <option value="parks">Parks &amp; Recreation</option>
+              <option value="waste">Solid Waste</option>
+              <option value="clerk">County Clerk &amp; Records</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-keyword">Service Name</label>
+            <input type="search" id="filter-keyword" name="q" placeholder="Filter by keyword...">
+          </div>
+
+          <button type="submit" class="btn-outline">Filter</button>
+        </form>
+      </div>
+
+      <!-- Cardless Dividers List -->
+      <ul class="service-directory-list">
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#pay-tax">Online Property Tax Payment &amp; Bill Lookup</a></h3>
+            <p>View current and prior year tax statements, print receipts, or pay securely online by e-check or card.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Finance &amp; Tax</span>
+            <span class="tag-type">Online Portal</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#building-permit">Residential &amp; Commercial Building Permits</a></h3>
+            <p>Apply for new construction, remodeling, electrical, plumbing, and mechanical permits or schedule inspections.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Planning &amp; Permitting</span>
+            <span class="tag-type">Application</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#gis-map">GIS Property &amp; Parcel Mapping</a></h3>
+            <p>Interactive county map displaying parcel boundaries, property valuation data, flood zones, and aerial imagery.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Planning &amp; Permitting</span>
+            <span class="tag-type">Interactive Map</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#vital-records">Birth, Death &amp; Marriage Certificates</a></h3>
+            <p>Request certified vital records issued in Macon County or apply for a North Carolina marriage license.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">County Clerk &amp; Records</span>
+            <span class="tag-type">In-Person / Mail</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#convenience-sites">Household Trash &amp; Recycling Convenience Centers</a></h3>
+            <p>Find locations, accepted recyclable materials, and operating hours for all 11 county convenience sites.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Solid Waste</span>
+            <span class="tag-type">Locations &amp; Hours</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#immunizations">Preventive Health Clinics &amp; Immunizations</a></h3>
+            <p>Schedule routine vaccinations, maternal health visits, dental screenings, and communicable disease testing.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Public Health</span>
+            <span class="tag-type">Appointment</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#shelter-rental">Park Pavilion &amp; Athletic Field Reservations</a></h3>
+            <p>Check availability and reserve picnic shelters, community centers, or ballfields for private and public events.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">Parks &amp; Recreation</span>
+            <span class="tag-type">Booking</span>
+          </div>
+        </li>
+
+        <li class="service-row">
+          <div class="service-main">
+            <h3><a href="#board-agendas">Public Meeting Agendas &amp; Livestream Archive</a></h3>
+            <p>Read upcoming Board of Commissioners meeting packets, sign up for public comment, or watch past sessions.</p>
+          </div>
+          <div class="service-tags">
+            <span class="tag-dept">County Clerk &amp; Records</span>
+            <span class="tag-type">Public Access</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>

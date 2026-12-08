@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official web portal for Macon County, North Carolina (Established 1828). Access resident services, property taxes, permits, parks, and county directories.">
+<meta name="keywords" content="Macon County NC, Franklin NC, Highlands NC, County Government, Property Tax, Building Permits, County Parks">
+<title>Macon County, NC | Official Municipal Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="residents-page">
+  
+  <!-- WCAG Skip Link for Accesibility Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Global Alert Banner -->
+  <div class="global-alert" role="region" aria-label="Public Alert">
+  <div class="container alert-inner">
+    <span class="alert-icon" aria-hidden="true">&#9888;</span>
+    <span class="alert-badge">URGENT ALERT</span>
+    <p>
+      <strong>Road Closure Notice:</strong> Hwy 64 West lane restrictions in effect through Friday at 5:00 PM.
+      <a href="#alerts">View all notices</a>
+    </p>
+  </div>
+</div>
+
+  <!-- Site Header & Search -->
+  <header class="site-header">
+  <nav id="primary-nav" aria-label="Primary Navigation" class="main-nav">
+    
+  <!-- Seal and County Name logos -->
+  <div class="header-brand">
+    <a href="index.html" class="brand-logo-link seal-link" aria-label="Macon County Home">
+      <img
+        src="images/mock-macon-county-north-carolina.png"
+        alt="Macon County, North Carolina Seal"
+        class="seal-img"
+      />
+    </a>
+    <a href="index.html" class="brand-logo-link name-link" aria-label="Macon County, North Carolina">
+      <img
+        src="images/Macon County Logoing centred.png"
+        alt="Macon County, North Carolina"
+        class="county-name-img"
+      />
+    </a>
+  </div>
+
+  <!-- Middle Navigation Links -->
+  <ul class="nav-list">
+    <li><a href="government.html" class="nav-link">Government</a></li>
+    <li><a href="departments.html" class="nav-link">Departments</a></li>
+    <li><a href="residents.html" class="nav-link">Residents</a></li>
+    <li><a href="services.html" class="nav-link">Services</a></li>
+    <li><a href="events.html" class="nav-link">Events</a></li>
+    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+  </ul>
+
+  <!-- Search Bar -->
+<form class="site-search" role="search" action="#search">
+  <label for="portal-search" class="visually-hidden">Search services, forms, or departments</label>
+  <input type="search" id="portal-search" name="q" placeholder="Search services, permits, tax info...">
+  <button type="submit" class="btn btn-primary search-btn" aria-label="Search">
+    <span aria-hidden="true">&#128269;</span>
+  </button>
+</form>
+  </header>
+
+<main>
+<!-- Resident Resources, Higher-Ups & Key Locations -->
+<!-- Resident Resources, Key Locations & Officials Side Panel -->
+<section id="civic-hub" class="civic-hub">
+  <div class="container">
+    <div class="hub-main-grid">
+
+      <!-- Left / Main Area: 2-Column Square Resident Resources & Important Locations -->
+      <div class="hub-left">
+
+        <!-- Resident Resources (2 Columns) -->
+        <div id="resident-resources" class="hub-section">
+          <div class="hub-header">
+            <h2>Resident Resources</h2>
+            <p>Essential services, utilities, and programs for Macon County residents.</p>
+          </div>
+
+          <div class="two-col-grid">
+            <a href="#pay-taxes" class="square-box-card">
+              <div class="square-media" aria-hidden="true">💳</div>
+              <div class="square-content">
+                <h3>Pay Property Taxes & Bills</h3>
+                <p>Online tax payments, billing inquiries, and payment schedules.</p>
+              </div>
+            </a>
+
+            <a href="#utilities" class="square-box-card">
+              <div class="square-media" aria-hidden="true">💧</div>
+              <div class="square-content">
+                <h3>Utilities, Water & Trash</h3>
+                <p>Start/stop service, water & sewer programs, and recycling rules.</p>
+              </div>
+            </a>
+
+            <a href="#permits" class="square-box-card">
+              <div class="square-media" aria-hidden="true">📐</div>
+              <div class="square-content">
+                <h3>Building Permits & Zoning</h3>
+                <p>Applications, inspections, land development rules, and forms.</p>
+              </div>
+            </a>
+
+            <a href="#parks" class="square-box-card">
+              <div class="square-media" aria-hidden="true">🌲</div>
+              <div class="square-content">
+                <h3>Parks, Recreation & Trails</h3>
+                <p>Local parks, greenways, facility rentals, and programs.</p>
+              </div>
+            </a>
+
+            <a href="#report" class="square-box-card">
+              <div class="square-media" aria-hidden="true">🛠️</div>
+              <div class="square-content">
+                <h3>Report a Concern</h3>
+                <p>Submit road hazards, maintenance requests, or code issues.</p>
+              </div>
+            </a>
+
+            <a href="#records-jobs" class="square-box-card">
+              <div class="square-media" aria-hidden="true">📂</div>
+              <div class="square-content">
+                <h3>Records, Jobs & Newcomers</h3>
+                <p>Public records requests, job openings, and newcomer guides.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Important Locations (2 Columns) -->
+        <div id="important-locations" class="hub-section">
+          <div class="hub-header">
+            <h2>Important Locations</h2>
+            <p>Key county buildings and public offices.</p>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="square-box-card">
+              <div class="square-media" aria-hidden="true">🏛️</div>
+              <div class="square-content">
+                <h3>County Courthouse & Admin</h3>
+                <p class="square-sub">5 West Main St, Franklin, NC 28734</p>
+                <p class="square-meta">Mon–Fri, 8 AM–5 PM • (828) 349-2000</p>
+                <a href="https://maps.google.com/?q=5+West+Main+Street+Franklin+NC+28734" target="_blank" rel="noopener" class="square-link">Map & Directions</a>
+              </div>
+            </div>
+
+            <div class="square-box-card">
+              <div class="square-media" aria-hidden="true">🏥</div>
+              <div class="square-content">
+                <h3>Health & Human Services</h3>
+                <p class="square-sub">1830 Lakeside Dr, Franklin, NC 28734</p>
+                <p class="square-meta">Mon–Fri, 8 AM–5 PM • (828) 349-2081</p>
+                <a href="https://maps.google.com/?q=1830+Lakeside+Drive+Franklin+NC+28734" target="_blank" rel="noopener" class="square-link">Map & Directions</a>
+              </div>
+            </div>
+
+            <div class="square-box-card">
+              <div class="square-media" aria-hidden="true">♻️</div>
+              <div class="square-content">
+                <h3>Solid Waste & Transfer Station</h3>
+                <p class="square-sub">1436 Lakeside Dr, Franklin, NC 28734</p>
+                <p class="square-meta">Mon–Sat, 7:30 AM–4:30 PM • (828) 349-2220</p>
+                <a href="https://maps.google.com/?q=1436+Lakeside+Drive+Franklin+NC+28734" target="_blank" rel="noopener" class="square-link">Map & Directions</a>
+              </div>
+            </div>
+
+            <div class="square-box-card">
+              <div class="square-media" aria-hidden="true">🌳</div>
+              <div class="square-content">
+                <h3>Recreation & Parks Office</h3>
+                <p class="square-sub">1288 Georgia Rd, Franklin, NC 28734</p>
+                <p class="square-meta">Mon–Fri, 8 AM–5 PM • (828) 349-2090</p>
+                <a href="#parks" class="square-link">View Facilities</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Side Panel: Officials & Higher-Ups -->
+      <aside id="higher-ups" class="officials-panel" aria-label="County Officials">
+        <div class="panel-box">
+          <div class="hub-header">
+            <h2>County Officials</h2>
+            <p>Leadership & administration contacts.</p>
+          </div>
+
+          <div class="official-list">
+            <div class="official-item">
+              <div class="official-avatar" aria-hidden="true">DR</div>
+              <div class="official-info">
+                <span class="official-role">County Manager</span>
+                <h3>Derek Roland</h3>
+                <p>Executive Administration</p>
+                <a href="mailto:manager@maconnc.org">manager@maconnc.org</a>
+                <span>(828) 349-2025</span>
+              </div>
+            </div>
+
+            <div class="official-item">
+              <div class="official-avatar" aria-hidden="true">BC</div>
+              <div class="official-info">
+                <span class="official-role">Board of Commissioners</span>
+                <h3>Board Chair & Members</h3>
+                <p>Policy & Public Meetings</p>
+                <a href="mailto:commissioners@maconnc.org">commissioners@maconnc.org</a>
+                <a href="#agendas">Agendas & Minutes</a>
+              </div>
+            </div>
+
+            <div class="official-item">
+              <div class="official-avatar" aria-hidden="true">DL</div>
+              <div class="official-info">
+                <span class="official-role">Department Leads</span>
+                <h3>Supervisors & Directors</h3>
+                <p>Dept. & Account Escalations</p>
+                <a href="#departments">Department Directory</a>
+                <span>(828) 349-2000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+   <!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    
+    <!-- Column 1: County Identity & Physical Location -->
+    <div class="footer-col footer-about">
+      <div class="footer-brand">
+        <span class="footer-title">Macon County, NC</span>
+        <span class="footer-tagline">Established 1828 &bull; Franklin, North Carolina</span>
+      </div>
+      <address class="footer-address">
+        <p><strong>County Courthouse &amp; Admin:</strong><br>
+        5 West Main Street<br>
+        Franklin, NC 28734</p>
+        <p><strong>Hours:</strong> Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <p><strong>Main Phone:</strong> <a href="tel:+18283492000">(828) 349-2000</a></p>
+      </address>
+    </div>
+
+    <!-- Column 2: Quick Civic Navigation -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Popular Services</h2>
+      <ul class="footer-links">
+        <li><a href="Payments.html">Pay Property Taxes &amp; Bills</a></li>
+        <li><a href="Permits-and-Development.html">Building Permits &amp; Zoning</a></li>
+        <li><a href="departments.html#directory">Department Directory</a></li>
+        <li><a href="Jobs.html">County Employment</a></li>
+        <li><a href="Urgent-News.html">Emergency &amp; Road Alerts</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Accessibility & Compliance -->
+    <div class="footer-col">
+      <h2 class="footer-heading">Accessibility &amp; Policies</h2>
+      <ul class="footer-links">
+        <li><a href="accessibility.html">WCAG 2.1 AA Accessibility Statement</a></li>
+        <li><a href="privacy.html">Website Privacy &amp; Public Records</a></li>
+        <li><a href="report-issue.html">Report a Website Issue</a></li>
+        <li><a href="title-vi.html">Title VI Non-Discrimination</a></li>
+      </ul>
+
+      <!-- Accessible Language Switcher -->
+      <details class="lang-selector">
+        <summary aria-label="Select Language">
+          <span aria-hidden="true">&#127760;</span> Language: English
+        </summary>
+        <ul class="lang-menu">
+          <li><a href="index.html" lang="en" aria-current="page">English</a></li>
+          <li><a href="es/index.html" lang="es">Espa&ntilde;ol (Spanish)</a></li>
+        </ul>
+      </details>
+    </div>
+
+  </div>
+
+  <!-- Bottom Legal Bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Macon County Government, North Carolina. All Rights Reserved.</p>
+      <a href="#main-content" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </div>
+</footer>
+<div class="lang-switcher" id="lang-switcher">
+  <button
+    type="button"
+    class="lang-fab"
+    id="lang-fab"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    aria-label="Choose language"
+  >
+    <span aria-hidden="true">&#127760;</span>
+  </button>
+
+  <div class="lang-switcher">
+  <input type="checkbox" id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu" />
+
+  <label for="lang-toggle" class="lang-fab" title="Choose language">
+    <span aria-hidden="true">&#127760;</span>
+  </label>
+
+  <div class="lang-menu" role="menu" aria-label="Select a language">
+    <div class="lang-menu-header">Language</div>
+    <a href="#lang-en" class="lang-option is-selected" lang="en">English</a>
+    <a href="#lang-es" class="lang-option" lang="es">Español (Spanish)</a>
+    <a href="#lang-zh-CN" class="lang-option" lang="zh-CN">中文 (Chinese)</a>
+    <a href="#lang-vi" class="lang-option" lang="vi">Tiếng Việt (Vietnamese)</a>
+    <a href="#lang-ar" class="lang-option" lang="ar" dir="rtl">العربية (Arabic)</a>
+  </div>
+</div>
+  </body>
+</html>
